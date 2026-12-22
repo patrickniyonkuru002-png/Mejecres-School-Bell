@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mejecres-school-bell.vercel.app/sitemap.xml
